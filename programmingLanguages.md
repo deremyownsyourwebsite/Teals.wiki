@@ -9,7 +9,7 @@
   - Dart
 - Interpreted (scripting) languages
   - Lua
-  - Python
+  - [Python](programmingLanguages/python)
   - Julia
   - Bash
   - zsh
